@@ -24,8 +24,44 @@ Total_hotel_cost = nights * hotel_cost_per_night * Hotel_rooms
 
 distance_disney = float(input("How many miles away do you live from Disney Land"))
 vehichle_mpg = float(input("How many mpg does your vehichle get?"))
+round_trip = distance_disney * 2
+gas_price = float(input("What is the current price of gas per gallon?"))
+gallons_needed = round_trip / vehichle_mpg
+total_gas_cost = gallons_needed * gas_price
+total_parking_cost = float(input("How much will you spend on parking per day?"))
+final_trip_cost = total_ticket_cost + total_food_cost + total_souvenir_cost + Total_hotel_cost + total_gas_cost + total_parking_cost
+cost_per_person = final_trip_cost / num_of_ppl
+cost_per_day = final_trip_cost / days
+trip_budget = input("What is your trip budget?")
+budget_difference = float(trip_budget) - final_trip_cost
+print("-----YOUR TRIP BUDGET-----")
+print(name)
+print(num_of_ppl, "people will attend this trip")
+print(days, "days will be spent at disneyland")
+print(nights, "nights will be spent at the hotel")
+print(park_hopper, "is the park hopper ticket price per person")
+print("the total ticket cost is", total_ticket_cost)
+print("the total food cost is", total_food_cost)
+print("the total souvenir cost is", total_souvenir_cost)
+print("the total hotel cost is", Total_hotel_cost)
+print(distance_disney, "is the distance from your home to disneyland")
+print(round_trip, "is the total distance of your trip")
+print(vehichle_mpg, "is your vehichle mpg")
+print(gas_price, "is the current price of gas per gallon")
+print(gallons_needed, "is the total gallons of gas needed for your trip")
+print(total_gas_cost, "is the total cost of gas for your trip")
+print(total_parking_cost, "is the total cost of parking for your trip")
+print("the total cost of your trip is", final_trip_cost)
+print("the cost per person is", cost_per_person)
+print(cost_per_day, "is the cost for eachday of your trip")
+print("your trip budget is", trip_budget)
+print("the difference between your trip budget and your total trip cost is", budget_difference)
+print("thank you for using my disneyland budget calc")
+print("calc is short for calculator")
+print("have a great trip!")
 
-# gas price = float(input("What is h"))
+
+
 
 
 # topo 
